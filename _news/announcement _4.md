@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Presented an oral presentation at the WOAS 2026 at Nagoya University.a
+Presented an oral presentation at the WOAS 2026 at Nagoya University.
