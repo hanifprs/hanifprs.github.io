@@ -24,7 +24,7 @@ announcements:
 latest_posts:
   enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  limit: 7 # leave blank to include all the blog posts
 ---
 
 Researcher with focus on ocean remote sensing, ecology, climate and physical oceanography for the past ± 5 years—experienced working at various international research centres and projects in Indonesia, South Korea and Japan. Currently at the Centre for Atmospheric and Oceanic Research (CAOS), <a href="https://caos.sakura.ne.jp/sao/">Satellite Oceanography Laboratory</a> as a master's student.
